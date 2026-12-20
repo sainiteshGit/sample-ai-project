@@ -24,6 +24,9 @@ This repository contains a collection of advanced C#/.NET sample applications an
 - **multi-agent/**
   - Example agents and utilities for multi-agent scenarios
   - Includes content generation and travel guide samples
+- **msft-agent-framework-fides-python/**
+  - Real Python Microsoft Agent Framework FIDES middleware demonstration
+  - Covers prompt-injection blocking, private-data exfiltration prevention, approval requests, and Agent Safety controls
 
 
 ## Key Features
