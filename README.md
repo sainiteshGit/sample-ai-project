@@ -27,6 +27,9 @@ This repository contains a collection of advanced C#/.NET sample applications an
 - **msft-agent-framework-fides-python/**
   - Real Python Microsoft Agent Framework FIDES middleware demonstration
   - Covers prompt-injection blocking, private-data exfiltration prevention, approval requests, and Agent Safety controls
+- **msft-agent-framework-tool-approval-python/**
+  - Python MAF sample for human approval of side-effecting tool calls
+  - Demonstrates rejection, exact-argument binding, tampering protection, and replay prevention
 
 
 ## Key Features
